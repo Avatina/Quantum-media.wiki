@@ -1,8 +1,8 @@
-Welcome to the Quantum-media wiki!
-
  Information Sciences deal with Personal knowledge system, creation and interaction.
 
  They include q-graphics, ob-subjective automagic-atomically worlds formation.
+
+**Future**
 
 * vertial tab browser: craft website layors or links
 * segmental architecture: render polygon and photo :like retoro lowpoly games.
