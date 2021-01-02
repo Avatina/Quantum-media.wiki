@@ -1,14 +1,8 @@
 **Concept**
 
-  Information Sciences deal with Personal knowledge system,
+  Information Sciences deal with Personal knowledge　system,　
 
-　　creation and interaction by both resoluting and organizing.
-
-**Future**
-
-* vertial tab browser :craft weblog layors or links
-* segmental structure :render polygon and photo
-* fantasy tool :book, watch, camera, key :no weapon
+  creation and interaction by both resoluting and organizing.
 
 **Method**
 
@@ -18,3 +12,5 @@
  _Detail provide objectivity in both sum and shine on picture_ 
 
    _Does assets game explain your idea, product and world ?_ 
+
+     _What can AI do ?_
