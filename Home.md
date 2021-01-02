@@ -1,17 +1,16 @@
 **Concept**
 
-  Information Sciences deal with Personal knowledge system, creation and interaction.
-
-  They include q-graphics, ob-subjective automagic-atomically worlds formation.
+  Information Sciences deal with Personal knowledge system, creation and interaction by both resoluting and organizing.
 
 **Future**
 
-* vertial tab browser :craft website layors or links
-* segmental architecture: render polygon and photo :like retoro lowpoly games
-* fantasy tool: stick, gun, camera, axe, katana, canon :indicate power
+* vertial tab browser :craft weblog layors or links
+* segmental structure :render polygon and photo
+* fantasy tool :book, watch, camera, key :no weapon
 
 **Method**
 
-* get information and make profile of fact
-* recall class or make a set
-* render project
+* organize links and decide the composition or gradation
+* assign a simple model to information  * render them
+
+ _Detail provide objectivity in both sum and shine on picture_ 
