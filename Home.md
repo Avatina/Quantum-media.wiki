@@ -17,4 +17,4 @@
 
  _Detail provide objectivity in both sum and shine on picture_ 
 
-   _Does assets game explain your idea, product, world ?_ 
+   _Does assets game explain your idea, product and world ?_ 
