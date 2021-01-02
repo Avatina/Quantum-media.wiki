@@ -6,6 +6,6 @@
 * select subject  
     _to comprehend with your sence_
 * organize links  
-    _and the composition or gradation_
+    _and compositions or gradations_
 * assign a model  
     _to information_ , _render them_
