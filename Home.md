@@ -4,9 +4,9 @@
 
 **Method**
 
-* select subject to comprehend with your sence
-* organize links and decide the composition or gradation
-* assign a simple model to information  * render them
+* select subject : to comprehend with your sence
+* organize links : and decide the composition or gradation
+* assign a simple model  : to information  * render them
 
  _Detail provide objectivity in both sum and shine on picture_ 
 
