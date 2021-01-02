@@ -1,8 +1,8 @@
 **Concept**
 
-  Information Sciences deal with Personal knowledge,　
+  This deal with Personal knowledge, creation and interaction
 
-  creation and interaction by both resoluting and organizing.
+  by both resoluting and organizing.
 
 **Method**
 
