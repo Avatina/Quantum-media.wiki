@@ -1,4 +1,5 @@
 **Concept**
+
  Information Sciences deal with Personal knowledge system, creation and interaction.
 
  They include q-graphics, ob-subjective automagic-atomically worlds formation.
