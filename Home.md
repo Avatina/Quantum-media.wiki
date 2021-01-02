@@ -3,9 +3,9 @@
   This deal with Personal knowledge, creation and interaction : by both resoluting and organizing.
 
 **Method**
-* select subject : to comprehend with your sence
-* organize links : and decide the composition or gradation
-* assign a simple model  : to information  * render them
+* select subject  _to comprehend with your sence_
+* organize links  _and decide the composition or gradation_
+* assign a model  _to information_  _render them_
 
  _Detail provide objectivity in both sum and shine on picture_ 
 
