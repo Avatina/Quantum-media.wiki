@@ -16,4 +16,5 @@
 * assign a simple model to information  * render them
 
  _Detail provide objectivity in both sum and shine on picture_ 
+
    _Does assets game explain your idea, product, world ?_ 
