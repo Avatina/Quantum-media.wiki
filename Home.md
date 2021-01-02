@@ -2,5 +2,4 @@
 :This deal with Personal knowledge, creation and interaction : by both resoluting and organizing.
 
 **Method**
-:/select subject_____________________________:/organize links__________________________:/assign a model
- _to comprehend with your sence______________and compositions or gradations____________to information_ , _render them_
+:/select subject:/organize links:/assign a model:/render them
