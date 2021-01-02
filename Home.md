@@ -1,4 +1,5 @@
 Welcome to the Quantum-media wiki!
+
 Information Sciences deal with Personal knowledge system , creation and interaction.
 The process include q-graphics, ob-subjective automagic-atomically worlds formation.
 
