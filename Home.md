@@ -6,9 +6,9 @@
 
 **Future**
 
-* vertial tab browser: craft website layors or links
-* segmental architecture: render polygon and photo :like retoro lowpoly games.
-* fantasy tool: stick, gun, camera, axe, katana, canon, or power
+* vertial tab browser :craft website layors or links
+* segmental architecture: render polygon and photo :like retoro lowpoly games
+* fantasy tool: stick, gun, camera, axe, katana, canon :indicate power
 
 **Method**
 
