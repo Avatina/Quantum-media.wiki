@@ -8,4 +8,4 @@
 * organize links  
     _and decide the composition or gradation_
 * assign a model  
-    _to information_  _render them_
+    _to information_ , _render them_
