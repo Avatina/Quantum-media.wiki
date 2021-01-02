@@ -1,1 +1,0 @@
-The technology are deeplearning, photo-processing, shadering, vector-processing
