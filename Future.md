@@ -1,0 +1,1 @@
+"Inovative""NextGeneration""DX""Edge"
