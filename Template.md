@@ -1,1 +1,0 @@
-Personal knowledge, creation and interaction : by both resoluting and organizing.
